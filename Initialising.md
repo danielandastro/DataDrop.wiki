@@ -1,0 +1,5 @@
+`Datacontroller.Init(name, encrypt, persist)`, this is required to use the database
+
+name is the name of your database, encrypt is a boolean value for encrypting the value of the key-value pair, and persist is detailed in the article with the same name
+
+Failure to initailise the database will result in an exception upon issuing commands to it
