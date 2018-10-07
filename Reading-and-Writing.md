@@ -6,4 +6,4 @@ The method `Datacontroller.Lookup("Key")` will return a string with the keyvalue
 
 The method `Datacontroller.ValueCheck("Key", "value")` will return true the keyvalue pair matches one in your database
 
-The method `Datacontroller.ValueCheck("Key")` will return true if the key matches a keyvalue pair in your database (does not check value match)
+The method `Datacontroller.ContainsKey("Key")` will return true if the key matches a keyvalue pair in your database (does not check value match)
